@@ -1136,6 +1136,7 @@ A curated list of awesome Lua frameworks, libraries and software.
 
 ### Security Tools
 
+* [PELock/Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Lua / Luau virtualizer and obfuscator (VM, FSM, weave, flat, string encryption, integrity checks).
 * [nmap/nmap](https://github.com/nmap/nmap) - Nmap - the Network Mapper. Github mirror of official SVN repository.
 * [alexazhou/VeryNginx](https://github.com/alexazhou/VeryNginx) - A very powerful and friendly nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards.
 * [loveshell/ngx_lua_waf](https://github.com/loveshell/ngx_lua_waf) - ngx_lua_waf是一个基于lua-nginx-module(openresty)的web应用防火墙
